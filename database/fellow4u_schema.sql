@@ -1,12 +1,13 @@
 -- Fellow4U — SQL Server (SSMS)
 -- Server: localhost\SQLEXPRESS  |  User: sa (hoặc Windows Authentication)
 -- Mở SSMS → New Query → dán và chạy (F5) toàn bộ file.
+-- KHÔNG dùng RESTORE DATABASE — file này là script .sql, không phải backup .bak.
 
-IF NOT EXISTS (SELECT name FROM sys.databases WHERE name = N'fellow4u_db')
-BEGIN
-  CREATE DATABASE fellow4u_db;
-END
-GO
+-- IF NOT EXISTS (SELECT name FROM sys.databases WHERE name = N'fellow4u_db')
+-- BEGIN
+--   -- CREATE DATABASE fellow4u_db;
+-- END
+-- GO
 
 USE fellow4u_db;
 GO
